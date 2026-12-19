@@ -12,7 +12,7 @@ sections:
         <br>
 
         ### [Classical Electrodynamics](/videos/classical-electrodynamics/)
-        Field and potential problems via vector integration and special functions, boundary-value problems with PDEs, multipole expansions, and Maxwell's equations.
+        Field and potential problems via vector integration and special functions, boundary-value problems with PDEs, and Maxwell's equations.
         <br>
     
         ### [Classical Mechanics](/videos/classical-mechanics/)
