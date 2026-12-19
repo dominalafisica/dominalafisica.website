@@ -32,7 +32,7 @@ sections:
         - name: "Clear Derivations"
           description: "Detailed derivations and analytical methods."
           icon: book-open
-        - name: "Solved Problems"
+        - name: "Worked Problems"
           description: "Step-by-step solutions to physical problems."
           icon: pencil
         - name: "Open Access"
