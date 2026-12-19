@@ -9,10 +9,10 @@ sections:
       title: "Domina la Física"
       text: |
         <h2 style="font-size: 2.2rem; font-weight: 400; line-height: 1.3; margin-top: 80px; margin-bottom: 1.3rem;">
-          Providing educational materials for a clear and comprehensive understanding of physics.
+          Educational materials for a clear and comprehensive understanding of physics.
         </h2>
         <p style="font-size: 1.4rem; font-weight: 300; opacity: 0.9;">
-          Emphasizing problem solving, mathematical derivations, and demonstrations.
+          Theoretical foundations, derivations, and worked problems.
         </p>
       cta:
         label: Physics Notes
@@ -51,7 +51,7 @@ sections:
         Comprehensive notes for undergraduate and graduate physics.
 
         - **Mathematical Methods:** Differential equations, special functions, vector analysis, and analytical tools.
-        - **Classical Electrodynamics:** Potential and field, multipole expansions, boundary-value problems, and Maxwell's equations.
+        - **Classical Electrodynamics:** Potential and field, boundary-value problems, and Maxwell's equations.
         - **Classical Mechanics:** Newtonian, Lagrangian, and Hamiltonian formulations, as well as rigid body dynamics.
         - **Quantum Mechanics:** Dirac formalism and advanced quantum systems.
     design:
