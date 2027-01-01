@@ -32,10 +32,7 @@ sections:
         </div>
         </div>
         <hr style="opacity: 0.15; margin: 4rem 0;">
-
-        <div style="margin-bottom: 2rem; border-bottom: 1px solid var(--note-border); padding-bottom: 1rem;">
-        <a href="/docs/" style="text-decoration: none; color: #3b82f6; font-weight: 600; font-size: 1.1rem;">⬅ Back to Technical Notes Index</a>
-        </div>
+    
         <div class="video-grid" style="align-items: center; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
         <div style="position: relative; background-color: var(--note-card-bg); border: 1px solid var(--note-border); border-radius: 8px; overflow: hidden; width: 100%; max-width: 320px; aspect-ratio: 8.5 / 11; margin: 0 auto; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);">
         <img src="/docs/quantum-mechanics/Images/Selected-problems-Sakurai-chapter-1/Selected-problems-Sakurai-chapter-1_v1.0-1.png" alt="Preview" style="position: absolute; top: 0; left: 0; width: 100% !important; height: 100% !important; object-fit: cover; object-position: top; opacity: 0.6; display: block; margin: 0 !important; padding: 0 !important;">
@@ -47,11 +44,9 @@ sections:
         </div>
         <div>
         <h3 style="margin-top: 0; color: #60a5fa; font-size: 1.8rem;">The Hydrogen Molecular Ion $H_2^+$ with Overlap: Symmetric and Antisymmetric States via the LCAO Method </h3>
-        <p style="margin-bottom: 1.5rem; line-height: 1.6;"><strong>Abstract:</strong><br><em> In this note, we present a derivation of the symmetric and antisymmetric states of the hydrogen molecular ion $H_2^+$ with overlap. Employing the Born-Oppenheimer approximation and the LCAO method, we construct the generalized eigenvalue problem. In addition, we provide a physical interpretation of the hopping, a parameter that couples the time evolution of the atomic orbitals. Finally, we determine the eigenenergies and the eigenstates of the system.</em></p>
+        <p style="margin-bottom: 1.5rem; line-height: 1.6;"><strong>Abstract:</strong><br><em>In this note we solve a selection of problems from Sakurai's *Modern Quantum Mechanics* Chapter~1. It aims to cover primarily Dirac's formalism, so the problems are chosen to practice this formulation. We omit some exercises in this chapter that concern spin, since this is a topic that is treated in detail in Chapter 3 of the textbook.</em></p>
         <details style="border: 1px solid var(--note-border); border-radius: 6px; padding: 1rem; background-color: var(--note-details-bg);">
-        <summary style="cursor: pointer; color: #3b82f6; font-weight: bold; font-size: 1.1rem; list-style: none;">▶ Read full technical details...</summary>
-        <div style="margin-top: 15px; font-style: italic; font-size: 1rem; color: var(--note-details-text); line-height: 1.6;"> <br><br> DOI: <a href="https://doi.org/10.5281/zenodo.20580188" target="_blank"> https://doi.org/10.5281/zenodo.20277928</a> </div>
-        </details>
+        <summary style="cursor: pointer; color: #3b82f6; font-weight: bold; font-size: 1.1rem; list-style: none;">
         </div>
         </div>
         </div>
