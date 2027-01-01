@@ -33,6 +33,7 @@ sections:
         </div>
         <hr style="opacity: 0.15; margin: 4rem 0;">
     
+        <div class="expand-container" style="padding: 2rem 0; color: var(--note-text);">
         <div class="video-grid" style="align-items: center; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
         <div style="position: relative; background-color: var(--note-card-bg); border: 1px solid var(--note-border); border-radius: 8px; overflow: hidden; width: 100%; max-width: 320px; aspect-ratio: 8.5 / 11; margin: 0 auto; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);">
         <img src="/docs/quantum-mechanics/Images/Selected-problems-Sakurai-chapter-1/Selected-problems-Sakurai-chapter-1_v1.0-1.png" alt="Preview" style="position: absolute; top: 0; left: 0; width: 100% !important; height: 100% !important; object-fit: cover; object-position: top; opacity: 0.6; display: block; margin: 0 !important; padding: 0 !important;">
@@ -45,8 +46,6 @@ sections:
         <div>
         <h3 style="margin-top: 0; color: #60a5fa; font-size: 1.8rem;">The Hydrogen Molecular Ion $H_2^+$ with Overlap: Symmetric and Antisymmetric States via the LCAO Method </h3>
         <p style="margin-bottom: 1.5rem; line-height: 1.6;"><strong>Abstract:</strong><br><em>In this note we solve a selection of problems from Sakurai's *Modern Quantum Mechanics* Chapter~1. It aims to cover primarily Dirac's formalism, so the problems are chosen to practice this formulation. We omit some exercises in this chapter that concern spin, since this is a topic that is treated in detail in Chapter 3 of the textbook.</em></p>
-        <details style="border: 1px solid var(--note-border); border-radius: 6px; padding: 1rem; background-color: var(--note-details-bg);">
-        <summary style="cursor: pointer; color: #3b82f6; font-weight: bold; font-size: 1.1rem; list-style: none;">
         </div>
         </div>
         </div>
