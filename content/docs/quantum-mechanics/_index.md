@@ -26,7 +26,7 @@ sections:
         <p style="margin-bottom: 1.5rem; line-height: 1.6;"><strong>Abstract:</strong><br><em> In this note, we present a derivation of the symmetric and antisymmetric states of the hydrogen molecular ion $H_2^+$ with overlap. Employing the Born-Oppenheimer approximation and the LCAO method, we construct the generalized eigenvalue problem. In addition, we provide a physical interpretation of the hopping, a parameter that couples the time evolution of the atomic orbitals. Finally, we determine the eigenenergies and the eigenstates of the system.</em></p>
         <details style="border: 1px solid var(--note-border); border-radius: 6px; padding: 1rem; background-color: var(--note-details-bg);">
         <summary style="cursor: pointer; color: #3b82f6; font-weight: bold; font-size: 1.1rem; list-style: none;">▶ Read full technical details...</summary>
-        <div style="margin-top: 15px; font-style: italic; font-size: 1rem; color: var(--note-details-text); line-height: 1.6;"> <br><br> DOI: <a href="https://doi.org/10.5281/zenodo.20277928" target="_blank"> https://doi.org/10.5281/zenodo.20277928</a> </div>
+        <div style="margin-top: 15px; font-style: italic; font-size: 1rem; color: var(--note-details-text); line-height: 1.6;"> <br><br> DOI: <a href="https://doi.org/10.5281/zenodo.20580188" target="_blank"> https://doi.org/10.5281/zenodo.20580188</a> </div>
         </details>
         </div>
         </div>
