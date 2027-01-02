@@ -45,7 +45,8 @@ sections:
         </div>
         <div>
         <h3 style="margin-top: 0; color: #60a5fa; font-size: 1.8rem;">Selected Problems in Quantum Mechanics: Volume 1</h3>
-        <p style="margin-bottom: 1.5rem; line-height: 1.6;"><strong>Abstract:</strong><br><em>In this note we solve a selection of problems from Sakurai's <em>Modern Quantum Mechanics</em> Chapter 1. It aims to cover primarily Dirac's formalism, so the problems are chosen to practice this formulation. We omit some exercises in this chapter that concern spin, since this is a topic that is treated in detail in Chapter 3 of the textbook.</em></p>
+        <p style="margin-bottom: 1.5rem; line-height: 1.6;"><strong>Abstract:</strong><br>In this note we solve a selection of problems from Sakurai's <span style="font-style: italic;">Modern Quantum Mechanics</span> Chapter 1. It aims to cover primarily Dirac's formalism, so the problems are chosen to practice this formulation. We omit some exercises in this chapter that concern spin, since this is a topic that is treated in detail in Chapter 3 of the textbook.</p>
+
         </div>
         </div>
         </div>
